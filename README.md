@@ -1,20 +1,44 @@
-<h1 align="center">Hi , I'm Arvind Ashok</h1>
-<h3 align="center">Computer Science major at BMS College of Engineering</h3>
+<div align="center">
+  <h1>Hi, I'm Arvind Ashok</h1>
+  <p><strong>Applied AI / ML Engineer</strong> &nbsp;•&nbsp; LLM Post-Training &nbsp;•&nbsp; Agentic Systems &nbsp;•&nbsp; AI Security</p>
+  <p>
+    <a href="https://linkedin.com/in/arvindashok143" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://ieeexplore.ieee.org/document/10782525" target="_blank">
+      <img src="https://img.shields.io/badge/IEEE_Publication-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE Publication" />
+    </a>
+  </p>
+</div>
 
--  Currently expanding my knowledge in **Cybersecurity** through **professional certificate courses**
-  
--  Conducting research on **Malware Analysis and Large Language Models**
-  
--  Interested in learning more about **Ethical Hacking**
+---
 
--  Learning about **fine tuning domain specific LLMs**
+### Focus Areas
 
--  Passionate about building **high-performance PCs**
+- **LLM Post-Training & Alignment:** Fine-tuning and optimizing small and mid-sized language models (SFT, RL, distillation, and model routing) for low-latency, cost-efficient production use cases
+- **Agentic Systems & Evaluations:** Building synthetic evaluation gyms, LLM-as-a-judge pipelines and browser-automation harnesses
+- **AI Security & Guardrails:** Tool-call safety classification, scam/phishing detection, and applied threat analysis
+- **Outside of work:** Building high-performance PCs
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/arvindashok143" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="arvindashok143" height="30" width="40" /></a>
-</p>
+### Tech Stack
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+**ML & Post-Training**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![vLLM](https://img.shields.io/badge/vLLM-1E293B?style=flat-square)
+![TRL & PEFT](https://img.shields.io/badge/TRL_%2F_PEFT_%2F_Unsloth-4F46E5?style=flat-square)
+
+**Agents, Infra & Tools**  
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+### Selected Public Work
+
+- **[Phishing URL Detection](https://github.com/arvindashok/Phishing_Detection)** — Comparative benchmark of ML, DL, and gradient-boosting models across six phishing URL datasets (*First-author paper published at [IEEE CVMI 2024](https://ieeexplore.ieee.org/document/10782525)*)
+- **[RAG-ChatBot](https://github.com/arvindashok/RAG-ChatBot)** — Multi-source Retrieval-Augmented Generation pipeline built with LangChain, ChromaDB, Llama 3, and GPT-4
+- **[CLI-Assistant](https://github.com/arvindashok/CLI-Assistant)** — Lightweight Python CLI assistant for generating and formatting shell commands
